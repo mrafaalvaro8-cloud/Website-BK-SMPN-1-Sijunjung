@@ -23,7 +23,7 @@ Digunakan oleh siswa di HP/laptop sekolah atau rumah, dan oleh guru BK di ruang 
 
 ## Capabilities and Constraints
 - Google OAuth login
-- Kuesioner berjenjang per kelas (7A-9E)
+- Kuesioner berjenjang per kelas (7.1–9.5, 13 kelas)
 - Booking jadwal dan riwayat konseling
 - Tanya jawab anonim dengan kategori (belajar, emosi, sosial)
 - Modul absensi dan EWS untuk Guru BK
